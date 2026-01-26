@@ -30,7 +30,7 @@
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=yongwi&theme=dark&hide_border=true&background=0D1117&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak"/>
       <br><br>
       <div align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=dimasma0305&show_icons=true&theme=transparent&hide_border=true&count_private=true&icon_color=58a6ff&text_color=c7d4e5" alt="GitHub Stats"/>
+        <img src="https://github-readme-stats.vercel.app/api?username=yongwi&show_icons=true&theme=transparent&hide_border=true&count_private=true&icon_color=58a6ff&text_color=c7d4e5" alt="GitHub Stats"/>
       </div>
     </td>
   </tr>
